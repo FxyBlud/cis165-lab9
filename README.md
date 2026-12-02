@@ -26,7 +26,6 @@ MIN_RANGE = 30;
 
 
 ## How to compile and run
-[the method you actually used, e.g. g++ or OnlineGDB]
 g++ -std=c++17 -Wall -Wextra reverse_array.cpp -o reverse_array
 ./reverse_array
 
@@ -45,9 +44,6 @@ Values range from 30 to 1000, made with rand() % (MAX_RANGE - MIN_RANGE + 1) + M
 | Single element (SIZE 1) | [5] | [5] | [5] | Y |
 | My own (repeats/negatives) | [4,1,7,7,9,3,6] | [6,3,9,7,7,1,4] | [6,3,9,7,7,1,4] | Y |
 | Final random run | 830 465 977 915 87 567 313 712 973 116 794 730 130 994 540 231 450 142 465 737 728 35 428 | 428 35 728 737 465 142 450 231 540 994 130 730 794 116 973 712 313 567 87 915 977 465 830 | 428 35 728 737 465 142 450 231 540 994 130 730 794 116 973 712 313 567 87 915 977 465 830 | Y |
-
-Corrections: [any error you fixed and the rerun, or "None"]
-Restored after testing: [e.g. "Set SIZE back to 23 and put the rand() fill loop back"]
 
 ## Explanation
 1. How do you pair the left and right indices, and where does the loop stop?
